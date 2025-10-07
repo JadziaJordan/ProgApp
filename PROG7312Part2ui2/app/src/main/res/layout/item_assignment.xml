@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/assignment_item_bg"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Assignment Name -->
+    <EditText
+        android:id="@+id/assignmentName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text=""
+        android:hint="Assignment Name"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:background="@null"
+        android:padding="8dp"
+        android:textColorHint="#999999" />
+
+    <!-- Weight Input -->
+    <EditText
+        android:id="@+id/weightInput"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:background="@drawable/input_small_bg"
+        android:hint="Weight %"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:inputType="numberDecimal"
+        android:maxLength="5"
+        android:layout_marginHorizontal="4dp" />
+
+    <!-- Mark Input -->
+    <EditText
+        android:id="@+id/markInput"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:background="@drawable/input_small_bg"
+        android:hint="Mark %"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:inputType="numberDecimal"
+        android:maxLength="5"
+        android:layout_marginHorizontal="4dp" />
+
+    <!-- Delete Button -->
+    <ImageButton
+        android:id="@+id/deleteButton"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@android:drawable/ic_delete"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Delete assignment"
+        android:layout_marginStart="4dp" />
+
+</LinearLayout>
